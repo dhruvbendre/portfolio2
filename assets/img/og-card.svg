@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="g" cx="65%" cy="35%" r="55%">
+      <stop offset="0" stop-color="#dc2626" stop-opacity=".75"/>
+      <stop offset=".48" stop-color="#991b1b" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050505"/>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="none" stroke="#ef4444" stroke-opacity=".18">
+    <path d="M120 170h960M120 260h960M120 350h960M120 440h960"/>
+    <path d="M220 90v460M420 90v460M620 90v460M820 90v460M1020 90v460"/>
+  </g>
+  <text x="86" y="286" fill="#fafafa" font-family="Arial, sans-serif" font-size="92" font-weight="800">DHRUV BENDRE</text>
+  <text x="92" y="360" fill="#f87171" font-family="Arial, sans-serif" font-size="34" font-weight="700">AI Engineer | Data Scientist | Data Analyst</text>
+</svg>
